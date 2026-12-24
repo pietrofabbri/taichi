@@ -14,6 +14,9 @@ Consultate il 24/12/2026 attraverso un motore di ricerca, leggendo riassunti ed 
 
 - [Wuji](https://en.wikipedia.org/wiki/Wuji_(philosophy)) e [Taijitu](https://en.wikipedia.org/wiki/Taijitu), Wikipedia: il testo di Zhou Dunyi (XI secolo) e le letture taoista e neoconfuciana
 - [Zhang Sanfeng](https://en.wikipedia.org/wiki/Zhang_Sanfeng), Wikipedia, e [Ignorance, Legend and Taijiquan](http://www.nardis.com/~twchan/henning.html), S. Henning: la leggenda e le sue fonti
+- [The 10 essential Yang style Tai Chi principles](https://qialance.com/10-yang-style-tai-chi-principles/), Qialance, e [The Ten Essential Points](https://gwongzaukungfu.com/en/the-ten-essential-points-of-taijiquan/), Gwong Zau Kung Fu: i dieci punti di Yang Chengfu con i caratteri cinesi
+- [Training Song Kua](https://chen-taiji.com/training-%E6%9D%BE%E8%83%AF-song-kua-and-%E8%BD%AC%E8%83%AF-zhuan-kua-in-chen-style-taijiquan/), chen-taiji.com, e [Tai Chi & Qigong Glossary](https://oldpueblotaichi.com/glossary), Old Pueblo Tai Chi: anca rilassata e coccige
+- [The impact of anterior knee displacement on knee joint load during the forward bow step in Tai Chi](https://pmc.ncbi.nlm.nih.gov/articles/PMC11518730), 2024: posizione del ginocchio e carico nel passo arcuato
 
 ## Materiale personale di origine (non incluso in questo repository per diritti d'autore)
 

@@ -13,7 +13,7 @@ Revisione dei capitoli in ordine, per coerenza, fonti e chiarezza. Aggiornato il
 | Capitolo | Stato |
 |---|---|
 | `00-fondamenta/01-principi-taoisti-e-taiji.md` | rivisto il 24/12/2026 |
-| `00-fondamenta/02-postura-e-allineamento.md` | da rivedere |
+| `00-fondamenta/02-postura-e-allineamento.md` | rivisto il 24/12/2026 |
 | `00-fondamenta/03-respirazione.md` | da rivedere |
 | `00-fondamenta/04-radicamento-ed-equilibrio.md` | da rivedere |
 | `00-fondamenta/05-camminata-tai-chi.md` | da rivedere |
@@ -47,3 +47,17 @@ Revisione dei capitoli in ordine, per coerenza, fonti e chiarezza. Aggiornato il
 
 - I nomi propri seguono due sistemi: Chang San Feng, Yang Lu Ch'an e Ho Nan da una parte, Yang Luchan e i nomi dei movimenti dall'altra. Quale tenere in tutto il corso?
 - "Cosmologia taoista": va bene così, o si nomina anche la radice neoconfuciana?
+
+### `00-fondamenta/02-postura-e-allineamento.md`
+
+**Cambiato**
+
+- Rimando corretto: il radicamento è nel file 04, non 05.
+- Aggiunti i caratteri cinesi ai termini con una fonte.
+- Segnati nel testo quattro punti da verificare: bacino, "Diao Dang", misura del Dan Tian, scheletro e muscoli. Al ginocchio è stato aggiunto un rimando agli studi.
+
+**Dubbi**
+
+- Bacino neutro o leggermente retroverso? Anche lo Zhan Zhuang dice "leggermente retroverso". Da chiedere all'istruttore.
+- "Diao Dang" è il termine giusto per il punto 6?
+- Ginocchio: qui "non supera la punta", nel capitolo sulla camminata "sopra la caviglia". Quale indicazione tenere?

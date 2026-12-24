@@ -45,7 +45,7 @@ Ogni file di `04-forma-24/` è pensato per una o più sessioni da 10 minuti: let
 - [x] Struttura del repository e indice completo
 - [x] Fondamenta, Qi Gong, MTC, storia e stili: prima stesura completa
 - [x] Forma 24: sequenza completa con nomi e descrizione tecnica di base
-- [ ] Revisione dei capitoli (coerenza, fonti, chiarezza): 1 su 20, vedi [`REVISIONE.md`](./REVISIONE.md)
+- [ ] Revisione dei capitoli (coerenza, fonti, chiarezza): 2 su 20, vedi [`REVISIONE.md`](./REVISIONE.md)
 - [ ] Forma 24: dettaglio applicazioni marziali movimento per movimento (da espandere)
 - [ ] Integrazione con trascrizioni dai video personali (Taifulness™, Energia e Forma)
 - [ ] Note di pratica personale / log dei progressi
