@@ -10,7 +10,7 @@ Il Tai Chi Chuan ("pugilato della polarità suprema") prende il nome proprio da 
 
 ## Yin e Yang
 
-Yin e Yang non sono forze in opposizione ma **polarità complementari**: non esiste l'una senza l'altra, e ciascuna contiene already un seme dell'altra (da cui il punto bianco nel nero e il punto nero nel bianco nel simbolo del Taijitu). Applicati al corpo e al movimento nel Tai Chi:
+Yin e Yang non sono forze in opposizione ma **polarità complementari**: non esiste l'una senza l'altra, e ciascuna contiene già un seme dell'altra (da cui il punto bianco nel nero e il punto nero nel bianco nel simbolo del Taijitu). Applicati al corpo e al movimento nel Tai Chi:
 
 | Yin | Yang |
 |---|---|
@@ -23,10 +23,18 @@ In ogni istante della pratica, il corpo distribuisce costantemente peso e intenz
 
 ## Il principio "evitare forza contro forza"
 
-Principio cardine, attribuito nella tradizione leggendaria al monaco taoista Chang San Feng (circa 1200 d.C.), ispirato all'osservazione della sinuosità di un serpente contro gli attacchi diretti di una gazza. Nella pratica marziale e nel movimento quotidiano, si traduce nel **non opporsi direttamente a una forza in arrivo**, ma nell'accoglierla, deviarla o assorbirla, per poi restituirla o neutralizzarla sfruttando la circolarità del movimento piuttosto che la resistenza muscolare.
+Principio cardine, attribuito nella tradizione leggendaria al monaco taoista Chang San Feng (in pinyin Zhang Sanfeng; circa 1200 d.C., *data da verificare*), ispirato all'osservazione della sinuosità di un serpente contro gli attacchi diretti di una gazza. Nella pratica marziale e nel movimento quotidiano, si traduce nel **non opporsi direttamente a una forza in arrivo**, ma nell'accoglierla, deviarla o assorbirla, per poi restituirla o neutralizzarla sfruttando la circolarità del movimento piuttosto che la resistenza muscolare.
 
 Questo principio è alla base della distinzione tra "forza" (Li, 力 — forza muscolare grezza) e "energia interna" (Jin, 勁 — forza generata da struttura, radicamento e coordinazione del corpo intero), che è l'obiettivo tecnico di fondo di tutta la pratica del Tai Chi.
 
 ## Perché studiarli prima della forma
 
 Questi principi non sono "filosofia a parte" rispetto alla pratica fisica: sono le istruzioni operative implicite di ogni movimento della Forma 24. Senza di essi, la forma rischia di restare una sequenza coreografica memorizzata; con essi, ogni movimento diventa un'applicazione concreta di questi concetti (si veda anche `02-medicina-tradizionale-cinese/03-wu-xing-cinque-elementi.md` per il collegamento con le 5 direzioni fondamentali, e `04-forma-24/` per come questi principi si manifestano nei singoli movimenti).
+
+## Fonti e punti da verificare
+
+- **Wuji e Taiji.** La coppia Wuji-Taiji ha il suo testo di riferimento nel commento di Zhou Dunyi al diagramma del Taiji (XI secolo). È un testo neoconfuciano che riprende anche idee taoiste. Che da Wuji nasca Taiji, come si dice qui, è la lettura taoista; per i neoconfuciani i due sono un solo principio.
+- **Chang San Feng.** È una leggenda, come dice il testo. Le fonti non concordano sull'epoca. Il primo scritto noto che lo lega alle arti marziali è del 1669, e il legame con il Tai Chi compare solo dall'Ottocento in poi.
+- **Gazza e serpente.** Nessuna fonte antica trovata per l'episodio. *Da verificare.*
+
+Link in `05-risorse/fonti.md`.

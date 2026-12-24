@@ -1,0 +1,143 @@
+# Stato della revisione
+
+Revisione dei capitoli in ordine, per coerenza, fonti e chiarezza. Aggiornato il 24/12/2026.
+
+**Come si legge**
+
+- La voce dell'autore resta com'è. Si correggono solo refusi, rimandi sbagliati, incoerenze tra capitoli ed errori con una fonte.
+- Le affermazioni su salute e storia senza fonte non sono state riscritte. Nel testo portano il segno *(da verificare)*, e in fondo al capitolo c'è l'elenco "Fonti e punti da verificare".
+- Le fonti nuove sono in `05-risorse/fonti.md`. Sono state lette solo attraverso un motore di ricerca.
+
+## Capitoli
+
+| Capitolo | Stato |
+|---|---|
+| `00-fondamenta/01-principi-taoisti-e-taiji.md` | rivisto il 24/12/2026 |
+| `00-fondamenta/02-postura-e-allineamento.md` | rivisto il 24/12/2026 |
+| `00-fondamenta/03-respirazione.md` | rivisto il 24/12/2026 |
+| `00-fondamenta/04-radicamento-ed-equilibrio.md` | rivisto il 24/12/2026 |
+| `00-fondamenta/05-camminata-tai-chi.md` | rivisto il 24/12/2026 |
+| `01-qigong/01-introduzione-qigong.md` | rivisto il 24/12/2026 |
+| `01-qigong/02-zhan-zhuang.md` | rivisto il 24/12/2026 |
+| `01-qigong/03-baduanjin-otto-pezzi-di-broccato.md` | rivisto il 24/12/2026 |
+| `02-medicina-tradizionale-cinese/01-qi-energia-vitale.md` | da rivedere |
+| `02-medicina-tradizionale-cinese/02-yin-yang.md` | da rivedere |
+| `02-medicina-tradizionale-cinese/03-wu-xing-cinque-elementi.md` | da rivedere |
+| `02-medicina-tradizionale-cinese/04-meridiani-e-organi-zang-fu.md` | da rivedere |
+| `02-medicina-tradizionale-cinese/05-tai-chi-e-mtc-le-otto-energie.md` | da rivedere |
+| `03-storia-e-stili/01-origini-e-leggenda.md` | da rivedere |
+| `03-storia-e-stili/02-principali-stili.md` | da rivedere |
+| `04-forma-24/00-overview-e-sequenza-completa.md` | da rivedere |
+| `04-forma-24/01-sezione-1-movimenti-1-6.md` | da rivedere |
+| `04-forma-24/02-sezione-2-movimenti-7-12.md` | da rivedere |
+| `04-forma-24/03-sezione-3-movimenti-13-18.md` | da rivedere |
+| `04-forma-24/04-sezione-4-movimenti-19-24.md` | da rivedere |
+
+## Dettaglio
+
+### `00-fondamenta/01-principi-taoisti-e-taiji.md`
+
+**Cambiato**
+
+- Refuso: "already" diventa "già".
+- Aggiunta la forma pinyin di Chang San Feng, perché altri nomi del corso sono in pinyin.
+- Segnata come da verificare la data "circa 1200".
+
+**Dubbi**
+
+- I nomi propri seguono due sistemi: Chang San Feng, Yang Lu Ch'an e Ho Nan da una parte, Yang Luchan e i nomi dei movimenti dall'altra. Quale tenere in tutto il corso?
+- "Cosmologia taoista": va bene così, o si nomina anche la radice neoconfuciana?
+
+### `00-fondamenta/02-postura-e-allineamento.md`
+
+**Cambiato**
+
+- Rimando corretto: il radicamento è nel file 04, non 05.
+- Aggiunti i caratteri cinesi ai termini con una fonte.
+- Segnati nel testo quattro punti da verificare: bacino, "Diao Dang", misura del Dan Tian, scheletro e muscoli. Al ginocchio è stato aggiunto un rimando agli studi.
+
+**Dubbi**
+
+- Bacino neutro o leggermente retroverso? Anche lo Zhan Zhuang dice "leggermente retroverso". Da chiedere all'istruttore.
+- "Diao Dang" è il termine giusto per il punto 6?
+- Ginocchio: qui "non supera la punta", nel capitolo sulla camminata "sopra la caviglia". Quale indicazione tenere?
+
+### `00-fondamenta/03-respirazione.md`
+
+**Cambiato**
+
+- Tolto "paradossa" come sinonimo di respiro toracico alto: le fonti mediche danno alla parola un altro significato.
+- Segnate le affermazioni sul corpo senza fonte. Trovata una fonte per il parasimpatico, con il suo limite.
+
+**Dubbi**
+
+- Apertura/chiusura e yin/yang sono accoppiate in modo opposto qui e nel capitolo su Yin e Yang. Quale schema segue il corso?
+- Qi di aria e cibo: petto o Dan Tian? Se si corregge, va fatto in due capitoli.
+- Il passo sulla camminata che favorisce il respiro viene dal materiale del corso: non verificabile da qui.
+
+### `00-fondamenta/04-radicamento-ed-equilibrio.md`
+
+**Cambiato**
+
+- Due rimandi corretti: le otto energie e la camminata.
+- "Mai 50/50" diventa "quasi mai 50/50, salvo nelle posizioni ferme": così com'era contraddiceva l'inizio della forma e la stazione del cavaliere.
+- Il nome del movimento 16-17 segue la tabella della Forma 24.
+- Chiarito che "Xu-Shi" significa "vuoto-pieno", in quest'ordine.
+
+**Dubbi**
+
+- La citazione finisce con "mani", l'originale con "dita". È ripetuta anche nella sezione 1 della Forma 24: si corregge in tutti e due i posti?
+- Il movimento 16-17 ha tre nomi diversi nel corso. Qui è stato usato quello della tabella; gli altri capitoli restano da allineare.
+
+### `00-fondamenta/05-camminata-tai-chi.md`
+
+**Cambiato**
+
+- "Yi Quan" diventa "Yiquan", come nel capitolo sullo Zhan Zhuang.
+- Segnati come da verificare i tre miglioramenti attribuiti alla camminata, con quello che dicono gli studi.
+
+**Dubbi**
+
+- Tra i tipi di passo mancano il passo indietro (Respingere la scimmia) e il passo laterale vero e proprio (Mani come nuvole). Vuoi aggiungerli?
+- Punto 3 della sequenza: il piede si appoggia tutto prima del trasferimento del peso o alla fine? Da controllare sul video.
+- "Molte scuole dedicano settimane alla sola camminata" viene dal materiale del corso: non verificabile da qui.
+
+### `01-qigong/01-introduzione-qigong.md`
+
+**Cambiato**
+
+- "Il singolo esercizio più efficace" diventa "considerato da molti maestri il singolo esercizio più importante", come nel capitolo sullo Zhan Zhuang. Prima era un'affermazione senza fonte.
+- Precisato che sono antiche le pratiche, non il nome "Qi Gong".
+
+**Dubbi**
+
+- "Nei Gong" come sinonimo di Qi Gong marziale: lo dice il corso o è una semplificazione?
+- Per le quattro categorie serve una fonte.
+
+### `01-qigong/02-zhan-zhuang.md`
+
+**Cambiato**
+
+- I "Benefici attesi" sono presentati come tradizione ed esperienza, non come fatti provati.
+- Segnati "tutte le arti marziali interne" e la spiegazione dei tremori.
+
+**Dubbi**
+
+- Bacino: stessa domanda del capitolo sulla postura.
+- L'avvertenza su dolore e capogiri è una cautela aggiunta nella nota, non viene da uno studio. Va bene?
+- La frase sui 20-40 minuti dei praticanti esperti è senza fonte.
+
+### `01-qigong/03-baduanjin-otto-pezzi-di-broccato.md`
+
+**Cambiato**
+
+- Refuso nel titolo: "I pratica" diventa "La pratica".
+- Il nome del movimento 16-17 segue la tabella della Forma 24.
+- Separati i benefici che vengono dai versi tradizionali da quelli senza fonte.
+- Segnate la data del testo Song e due affermazioni.
+
+**Dubbi**
+
+- Esercizio 4 e Mani come nuvole: qui "stesso principio" con il bacino fermo, ma nel resto del corso il movimento nasce dalla vita. Da chiarire.
+- Esercizio 2, "reni e milza": viene dal materiale del corso?
+- La nota di prudenza è aggiunta e non viene da uno studio. Va bene?

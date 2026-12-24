@@ -8,6 +8,30 @@
 - [Zhan zhuang — Wikipedia](https://en.wikipedia.org/wiki/Zhan_zhuang) — pratica della stazione del palo
 - [Traditional Chinese medicine — Wikipedia](https://en.wikipedia.org/wiki/Traditional_Chinese_medicine) — concetti base di Qi, Yin-Yang, Wu Xing, meridiani, organi Zang-Fu, diagnosi
 
+## Fonti aggiunte nella revisione dei capitoli
+
+Consultate il 24/12/2026 attraverso un motore di ricerca, leggendo riassunti ed estratti: le pagine non sono state aperte per intero. Prima di citarle come prova definitiva vanno rilette.
+
+- [Wuji](https://en.wikipedia.org/wiki/Wuji_(philosophy)) e [Taijitu](https://en.wikipedia.org/wiki/Taijitu), Wikipedia: il testo di Zhou Dunyi (XI secolo) e le letture taoista e neoconfuciana
+- [Zhang Sanfeng](https://en.wikipedia.org/wiki/Zhang_Sanfeng), Wikipedia, e [Ignorance, Legend and Taijiquan](http://www.nardis.com/~twchan/henning.html), S. Henning: la leggenda e le sue fonti
+- [The 10 essential Yang style Tai Chi principles](https://qialance.com/10-yang-style-tai-chi-principles/), Qialance, e [The Ten Essential Points](https://gwongzaukungfu.com/en/the-ten-essential-points-of-taijiquan/), Gwong Zau Kung Fu: i dieci punti di Yang Chengfu con i caratteri cinesi
+- [Training Song Kua](https://chen-taiji.com/training-%E6%9D%BE%E8%83%AF-song-kua-and-%E8%BD%AC%E8%83%AF-zhuan-kua-in-chen-style-taijiquan/), chen-taiji.com, e [Tai Chi & Qigong Glossary](https://oldpueblotaichi.com/glossary), Old Pueblo Tai Chi: anca rilassata e coccige
+- [The impact of anterior knee displacement on knee joint load during the forward bow step in Tai Chi](https://pmc.ncbi.nlm.nih.gov/articles/PMC11518730), 2024: posizione del ginocchio e carico nel passo arcuato
+- [Paradoxical respiration](https://gpnotebook.com/pages/respiratory-and-chest-medicine/paradoxical-respiration), GPnotebook, e [Paradoxical breathing: Mechanism](https://medicinespecifics.com/paradoxical-breathing-abdominal-paradox-mechanism/): che cosa significa "respirazione paradossa"
+- [Effects of voluntary slow breathing on heart rate and heart rate variability](https://www.sciencedirect.com/science/article/abs/pii/S0149763422002007), Laborde e altri, 2022: revisione sistematica sul respiro lento
+- [Zong Qi (Gathering Qi)](https://www.meandqi.com/knowledge-base/concepts/zong-qi-gathering-qi), Me & Qi: dove si forma, secondo la MTC, il Qi di aria e cibo
+- [Che cosa significa "其根在脚…"](https://www.sohu.com/a/484617936_121124690), Sohu (in cinese), e [Taichi Classics](https://taijidc.wordpress.com/taichi-classics/): la frase dei piedi, delle gambe e della vita, e la sua attribuzione discussa
+- [Double weighting](https://qi-encyclopedia.com/article.php?id=57), Qi Encyclopedia: letture diverse del "doppio peso"
+- [Thirteen Postures](https://www.egreenway.com/taichichuan/powers13.htm), M. Garofalo, e [five elements](https://discuss.yangfamilytaichi.com/viewtopic.php?t=1316), forum Yang Family Tai Chi: i cinque passi e i cinque elementi
+- [Age-related differences in Tai Chi gait](https://pubmed.ncbi.nlm.nih.gov/18226662/) e [Ground contact characteristics of Tai Chi gait](https://www.sciencedirect.com/science/article/abs/pii/S0966636204001134): studi sulla camminata Tai Chi
+- [Exercise for preventing falls](https://www.cochrane.org/about-us/news/new-cochrane-review-assesses-benefits-and-harms-exercise-preventing-falls-older-people-living), Cochrane, 2019: esercizio, Tai Chi e cadute negli anziani
+- [Yiquan](https://en.wikipedia.org/wiki/Yiquan), Wikipedia, e [Stepping Methods in Yiquan](https://dyhr.com/2026/04/04/the-art-of-moving-without-moving-stepping-methods-in-yiquan-and-the-internal-martial-arts/), dyhr.com: passi e posture dello Yiquan
+- [Qigong Therapy in 1950s China](https://www.eastasianhistory.org/40/Otehode-and-Penny/index.html), East Asian History, e [Qigong Fever](https://journals.openedition.org/chinaperspectives/4949), recensione del libro di D. Palmer: storia del nome "Qi Gong"
+- [The effects of standing meditation on balance](https://scholarworks.calstate.edu/downloads/hx11xg17b), tesi, California State University: muscoli profondi nella meditazione in piedi
+- [How Old Is Baduanjin Qigong?](https://www.taichiwuji.com/blog/baduanjin-qigong-history/), Taichiwuji, e [Ba Duan Jin](https://link.springer.com/rwe/10.1007/978-981-99-5009-6_11368), Springer: prime attestazioni e leggenda di Yue Fei
+- [Eight Brocades](https://globalspiritualstudies.com/eight-brocades/), Global Spiritual Studies: i versi tradizionali degli otto esercizi
+- [Baduanjin e equilibrio negli anziani](https://pubmed.ncbi.nlm.nih.gov/40177095/), 2025, e [Baduanjin for Health Benefits](https://onlinelibrary.wiley.com/doi/10.1155/2017/4548706), 2017: revisioni sistematiche
+
 ## Materiale personale di origine (non incluso in questo repository per diritti d'autore)
 
 Materiale video/audio/PDF di proprietà/acquistato da Pietro, catalogato nel documento di progetto "Attività fisica" (Cowork), usato come riferimento concettuale per alcune sezioni di questo corso (in particolare i concetti di Wu Xing/Ba Gua nel metodo Taifulness™, e il programma del corso istruttori OPES-CONI):
