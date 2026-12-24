@@ -8,6 +8,13 @@
 - [Zhan zhuang — Wikipedia](https://en.wikipedia.org/wiki/Zhan_zhuang) — pratica della stazione del palo
 - [Traditional Chinese medicine — Wikipedia](https://en.wikipedia.org/wiki/Traditional_Chinese_medicine) — concetti base di Qi, Yin-Yang, Wu Xing, meridiani, organi Zang-Fu, diagnosi
 
+## Fonti aggiunte nella revisione dei capitoli
+
+Consultate il 24/12/2026 attraverso un motore di ricerca, leggendo riassunti ed estratti: le pagine non sono state aperte per intero. Prima di citarle come prova definitiva vanno rilette.
+
+- [Wuji](https://en.wikipedia.org/wiki/Wuji_(philosophy)) e [Taijitu](https://en.wikipedia.org/wiki/Taijitu), Wikipedia: il testo di Zhou Dunyi (XI secolo) e le letture taoista e neoconfuciana
+- [Zhang Sanfeng](https://en.wikipedia.org/wiki/Zhang_Sanfeng), Wikipedia, e [Ignorance, Legend and Taijiquan](http://www.nardis.com/~twchan/henning.html), S. Henning: la leggenda e le sue fonti
+
 ## Materiale personale di origine (non incluso in questo repository per diritti d'autore)
 
 Materiale video/audio/PDF di proprietà/acquistato da Pietro, catalogato nel documento di progetto "Attività fisica" (Cowork), usato come riferimento concettuale per alcune sezioni di questo corso (in particolare i concetti di Wu Xing/Ba Gua nel metodo Taifulness™, e il programma del corso istruttori OPES-CONI):

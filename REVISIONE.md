@@ -1,0 +1,49 @@
+# Stato della revisione
+
+Revisione dei capitoli in ordine, per coerenza, fonti e chiarezza. Aggiornato il 24/12/2026.
+
+**Come si legge**
+
+- La voce dell'autore resta com'è. Si correggono solo refusi, rimandi sbagliati, incoerenze tra capitoli ed errori con una fonte.
+- Le affermazioni su salute e storia senza fonte non sono state riscritte. Nel testo portano il segno *(da verificare)*, e in fondo al capitolo c'è l'elenco "Fonti e punti da verificare".
+- Le fonti nuove sono in `05-risorse/fonti.md`. Sono state lette solo attraverso un motore di ricerca.
+
+## Capitoli
+
+| Capitolo | Stato |
+|---|---|
+| `00-fondamenta/01-principi-taoisti-e-taiji.md` | rivisto il 24/12/2026 |
+| `00-fondamenta/02-postura-e-allineamento.md` | da rivedere |
+| `00-fondamenta/03-respirazione.md` | da rivedere |
+| `00-fondamenta/04-radicamento-ed-equilibrio.md` | da rivedere |
+| `00-fondamenta/05-camminata-tai-chi.md` | da rivedere |
+| `01-qigong/01-introduzione-qigong.md` | da rivedere |
+| `01-qigong/02-zhan-zhuang.md` | da rivedere |
+| `01-qigong/03-baduanjin-otto-pezzi-di-broccato.md` | da rivedere |
+| `02-medicina-tradizionale-cinese/01-qi-energia-vitale.md` | da rivedere |
+| `02-medicina-tradizionale-cinese/02-yin-yang.md` | da rivedere |
+| `02-medicina-tradizionale-cinese/03-wu-xing-cinque-elementi.md` | da rivedere |
+| `02-medicina-tradizionale-cinese/04-meridiani-e-organi-zang-fu.md` | da rivedere |
+| `02-medicina-tradizionale-cinese/05-tai-chi-e-mtc-le-otto-energie.md` | da rivedere |
+| `03-storia-e-stili/01-origini-e-leggenda.md` | da rivedere |
+| `03-storia-e-stili/02-principali-stili.md` | da rivedere |
+| `04-forma-24/00-overview-e-sequenza-completa.md` | da rivedere |
+| `04-forma-24/01-sezione-1-movimenti-1-6.md` | da rivedere |
+| `04-forma-24/02-sezione-2-movimenti-7-12.md` | da rivedere |
+| `04-forma-24/03-sezione-3-movimenti-13-18.md` | da rivedere |
+| `04-forma-24/04-sezione-4-movimenti-19-24.md` | da rivedere |
+
+## Dettaglio
+
+### `00-fondamenta/01-principi-taoisti-e-taiji.md`
+
+**Cambiato**
+
+- Refuso: "already" diventa "già".
+- Aggiunta la forma pinyin di Chang San Feng, perché altri nomi del corso sono in pinyin.
+- Segnata come da verificare la data "circa 1200".
+
+**Dubbi**
+
+- I nomi propri seguono due sistemi: Chang San Feng, Yang Lu Ch'an e Ho Nan da una parte, Yang Luchan e i nomi dei movimenti dall'altra. Quale tenere in tutto il corso?
+- "Cosmologia taoista": va bene così, o si nomina anche la radice neoconfuciana?
