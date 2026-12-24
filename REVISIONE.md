@@ -28,7 +28,7 @@ Revisione dei capitoli in ordine, per coerenza, fonti e chiarezza. Aggiornato il
 | `03-storia-e-stili/01-origini-e-leggenda.md` | rivisto il 24/12/2026 |
 | `03-storia-e-stili/02-principali-stili.md` | rivisto il 24/12/2026 |
 | `04-forma-24/00-overview-e-sequenza-completa.md` | rivisto il 24/12/2026 |
-| `04-forma-24/01-sezione-1-movimenti-1-6.md` | da rivedere |
+| `04-forma-24/01-sezione-1-movimenti-1-6.md` | rivisto il 24/12/2026 |
 | `04-forma-24/02-sezione-2-movimenti-7-12.md` | da rivedere |
 | `04-forma-24/03-sezione-3-movimenti-13-18.md` | da rivedere |
 | `04-forma-24/04-sezione-4-movimenti-19-24.md` | da rivedere |
@@ -248,3 +248,16 @@ Revisione dei capitoli in ordine, per coerenza, fonti e chiarezza. Aggiornato il
 
 - 1955 o 1956? Il corso tiene il 1956, come la maggior parte delle fonti.
 - Caratteri semplificati qui e tradizionali altrove: va bene, o ne vuoi uno solo?
+
+### `04-forma-24/01-sezione-1-movimenti-1-6.md`
+
+**Cambiato**
+
+- Ripetizioni corrette: criniera tre volte, scimmia quattro. Prima erano "due, a volte tre" e "due".
+- Gru bianca: il palmo della mano alta non guarda in fuori, ma di lato e indietro.
+- Aggiunti i caratteri cinesi nei titoli e corretto il pinyin di Pípá.
+
+**Dubbi**
+
+- Partire a piedi uniti o già aperti? Da guardare sul video del corso.
+- Mani o dita nella frase classica? È lo stesso dubbio del capitolo sul radicamento.
