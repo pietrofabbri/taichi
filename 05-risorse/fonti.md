@@ -22,6 +22,10 @@ Consultate il 24/12/2026 attraverso un motore di ricerca, leggendo riassunti ed 
 - [Zong Qi (Gathering Qi)](https://www.meandqi.com/knowledge-base/concepts/zong-qi-gathering-qi), Me & Qi: dove si forma, secondo la MTC, il Qi di aria e cibo
 - [Che cosa significa "其根在脚…"](https://www.sohu.com/a/484617936_121124690), Sohu (in cinese), e [Taichi Classics](https://taijidc.wordpress.com/taichi-classics/): la frase dei piedi, delle gambe e della vita, e la sua attribuzione discussa
 - [Double weighting](https://qi-encyclopedia.com/article.php?id=57), Qi Encyclopedia: letture diverse del "doppio peso"
+- [Thirteen Postures](https://www.egreenway.com/taichichuan/powers13.htm), M. Garofalo, e [five elements](https://discuss.yangfamilytaichi.com/viewtopic.php?t=1316), forum Yang Family Tai Chi: i cinque passi e i cinque elementi
+- [Age-related differences in Tai Chi gait](https://pubmed.ncbi.nlm.nih.gov/18226662/) e [Ground contact characteristics of Tai Chi gait](https://www.sciencedirect.com/science/article/abs/pii/S0966636204001134): studi sulla camminata Tai Chi
+- [Exercise for preventing falls](https://www.cochrane.org/about-us/news/new-cochrane-review-assesses-benefits-and-harms-exercise-preventing-falls-older-people-living), Cochrane, 2019: esercizio, Tai Chi e cadute negli anziani
+- [Yiquan](https://en.wikipedia.org/wiki/Yiquan), Wikipedia, e [Stepping Methods in Yiquan](https://dyhr.com/2026/04/04/the-art-of-moving-without-moving-stepping-methods-in-yiquan-and-the-internal-martial-arts/), dyhr.com: passi e posture dello Yiquan
 
 ## Materiale personale di origine (non incluso in questo repository per diritti d'autore)
 

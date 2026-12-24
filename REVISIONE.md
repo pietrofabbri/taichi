@@ -16,7 +16,7 @@ Revisione dei capitoli in ordine, per coerenza, fonti e chiarezza. Aggiornato il
 | `00-fondamenta/02-postura-e-allineamento.md` | rivisto il 24/12/2026 |
 | `00-fondamenta/03-respirazione.md` | rivisto il 24/12/2026 |
 | `00-fondamenta/04-radicamento-ed-equilibrio.md` | rivisto il 24/12/2026 |
-| `00-fondamenta/05-camminata-tai-chi.md` | da rivedere |
+| `00-fondamenta/05-camminata-tai-chi.md` | rivisto il 24/12/2026 |
 | `01-qigong/01-introduzione-qigong.md` | da rivedere |
 | `01-qigong/02-zhan-zhuang.md` | da rivedere |
 | `01-qigong/03-baduanjin-otto-pezzi-di-broccato.md` | da rivedere |
@@ -88,3 +88,16 @@ Revisione dei capitoli in ordine, per coerenza, fonti e chiarezza. Aggiornato il
 
 - La citazione finisce con "mani", l'originale con "dita". È ripetuta anche nella sezione 1 della Forma 24: si corregge in tutti e due i posti?
 - Il movimento 16-17 ha tre nomi diversi nel corso. Qui è stato usato quello della tabella; gli altri capitoli restano da allineare.
+
+### `00-fondamenta/05-camminata-tai-chi.md`
+
+**Cambiato**
+
+- "Yi Quan" diventa "Yiquan", come nel capitolo sullo Zhan Zhuang.
+- Segnati come da verificare i tre miglioramenti attribuiti alla camminata, con quello che dicono gli studi.
+
+**Dubbi**
+
+- Tra i tipi di passo mancano il passo indietro (Respingere la scimmia) e il passo laterale vero e proprio (Mani come nuvole). Vuoi aggiungerli?
+- Punto 3 della sequenza: il piede si appoggia tutto prima del trasferimento del peso o alla fine? Da controllare sul video.
+- "Molte scuole dedicano settimane alla sola camminata" viene dal materiale del corso: non verificabile da qui.
