@@ -30,7 +30,7 @@ Revisione dei capitoli in ordine, per coerenza, fonti e chiarezza. Aggiornato il
 | `04-forma-24/00-overview-e-sequenza-completa.md` | rivisto il 24/12/2026 |
 | `04-forma-24/01-sezione-1-movimenti-1-6.md` | rivisto il 24/12/2026 |
 | `04-forma-24/02-sezione-2-movimenti-7-12.md` | rivisto il 24/12/2026 |
-| `04-forma-24/03-sezione-3-movimenti-13-18.md` | da rivedere |
+| `04-forma-24/03-sezione-3-movimenti-13-18.md` | rivisto il 24/12/2026 |
 | `04-forma-24/04-sezione-4-movimenti-19-24.md` | da rivedere |
 
 ## Dettaglio
@@ -273,3 +273,16 @@ Revisione dei capitoli in ordine, per coerenza, fonti e chiarezza. Aggiornato il
 **Dubbi**
 
 - Lo sguardo in Mani come nuvole segue "la mano dal lato dominante": vuol dire la mano alta? Da chiarire sul video.
+
+### `04-forma-24/03-sezione-3-movimenti-13-18.md`
+
+**Cambiato**
+
+- Movimento 15: la rotazione si fa con un passaggio di peso, non girando su una gamba sola.
+- Movimento 18: corretta la frase per cui prima non ci sono diagonali. Il primo calcio e il doppio pugno lo sono già.
+- Aggiunti i caratteri nei titoli. Segnata un'energia senza fonte.
+
+**Dubbi**
+
+- Gallo d'oro: la mano sale sopra la testa o all'altezza del viso? Da guardare sul video.
+- La nota di prudenza è aggiunta e non viene da uno studio. Va bene?
