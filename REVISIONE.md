@@ -19,7 +19,7 @@ Revisione dei capitoli in ordine, per coerenza, fonti e chiarezza. Aggiornato il
 | `00-fondamenta/05-camminata-tai-chi.md` | rivisto il 24/12/2026 |
 | `01-qigong/01-introduzione-qigong.md` | rivisto il 24/12/2026 |
 | `01-qigong/02-zhan-zhuang.md` | rivisto il 24/12/2026 |
-| `01-qigong/03-baduanjin-otto-pezzi-di-broccato.md` | da rivedere |
+| `01-qigong/03-baduanjin-otto-pezzi-di-broccato.md` | rivisto il 24/12/2026 |
 | `02-medicina-tradizionale-cinese/01-qi-energia-vitale.md` | da rivedere |
 | `02-medicina-tradizionale-cinese/02-yin-yang.md` | da rivedere |
 | `02-medicina-tradizionale-cinese/03-wu-xing-cinque-elementi.md` | da rivedere |
@@ -126,3 +126,18 @@ Revisione dei capitoli in ordine, per coerenza, fonti e chiarezza. Aggiornato il
 - Bacino: stessa domanda del capitolo sulla postura.
 - L'avvertenza su dolore e capogiri è una cautela aggiunta nella nota, non viene da uno studio. Va bene?
 - La frase sui 20-40 minuti dei praticanti esperti è senza fonte.
+
+### `01-qigong/03-baduanjin-otto-pezzi-di-broccato.md`
+
+**Cambiato**
+
+- Refuso nel titolo: "I pratica" diventa "La pratica".
+- Il nome del movimento 16-17 segue la tabella della Forma 24.
+- Separati i benefici che vengono dai versi tradizionali da quelli senza fonte.
+- Segnate la data del testo Song e due affermazioni.
+
+**Dubbi**
+
+- Esercizio 4 e Mani come nuvole: qui "stesso principio" con il bacino fermo, ma nel resto del corso il movimento nasce dalla vita. Da chiarire.
+- Esercizio 2, "reni e milza": viene dal materiale del corso?
+- La nota di prudenza è aggiunta e non viene da uno studio. Va bene?
