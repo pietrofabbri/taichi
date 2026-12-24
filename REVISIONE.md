@@ -29,7 +29,7 @@ Revisione dei capitoli in ordine, per coerenza, fonti e chiarezza. Aggiornato il
 | `03-storia-e-stili/02-principali-stili.md` | rivisto il 24/12/2026 |
 | `04-forma-24/00-overview-e-sequenza-completa.md` | rivisto il 24/12/2026 |
 | `04-forma-24/01-sezione-1-movimenti-1-6.md` | rivisto il 24/12/2026 |
-| `04-forma-24/02-sezione-2-movimenti-7-12.md` | da rivedere |
+| `04-forma-24/02-sezione-2-movimenti-7-12.md` | rivisto il 24/12/2026 |
 | `04-forma-24/03-sezione-3-movimenti-13-18.md` | da rivedere |
 | `04-forma-24/04-sezione-4-movimenti-19-24.md` | da rivedere |
 
@@ -261,3 +261,15 @@ Revisione dei capitoli in ordine, per coerenza, fonti e chiarezza. Aggiornato il
 
 - Partire a piedi uniti o già aperti? Da guardare sul video del corso.
 - Mani o dita nella frase classica? È lo stesso dubbio del capitolo sul radicamento.
+
+### `04-forma-24/02-sezione-2-movimenti-7-12.md`
+
+**Cambiato**
+
+- Mani come nuvole: nella Forma 24 i passi si accostano, non si incrociano, e le ripetizioni sono tre.
+- Frusta semplice: "Gong Bu laterale" diventa "passo arcuato, aperto verso sinistra".
+- Aggiunti i caratteri nei titoli e il nome cinese del "becco di gru".
+
+**Dubbi**
+
+- Lo sguardo in Mani come nuvole segue "la mano dal lato dominante": vuol dire la mano alta? Da chiarire sul video.
