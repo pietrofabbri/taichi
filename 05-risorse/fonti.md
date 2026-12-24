@@ -32,6 +32,14 @@ Consultate il 24/12/2026 attraverso un motore di ricerca, leggendo riassunti ed 
 - [Eight Brocades](https://globalspiritualstudies.com/eight-brocades/), Global Spiritual Studies: i versi tradizionali degli otto esercizi
 - [Baduanjin e equilibrio negli anziani](https://pubmed.ncbi.nlm.nih.gov/40177095/), 2025, e [Baduanjin for Health Benefits](https://onlinelibrary.wiley.com/doi/10.1155/2017/4548706), 2017: revisioni sistematiche
 
+### Capitoli dal 9 al 20
+
+Aperte il 24/12/2026 con uno strumento che legge la pagina e ne riassume il contenuto. Le citazioni letterali vanno ricontrollate sulla pagina.
+
+- [Qi](https://www.meandqi.com/knowledge-base/concepts/qi), Me & Qi, e [Functions of Qi](https://qi-encyclopedia.com/article.php?id=76), Qi Encyclopedia: funzioni e tipi di Qi
+- [Qi](https://en.wikipedia.org/wiki/Qi), Wikipedia: Qi innato e acquisito, posizione della scienza
+- [Determining the safety and effectiveness of Tai Chi](https://pmc.ncbi.nlm.nih.gov/articles/PMC9719113), 2022: rassegna di 210 revisioni sistematiche
+
 ## Materiale personale di origine (non incluso in questo repository per diritti d'autore)
 
 Materiale video/audio/PDF di proprietà/acquistato da Pietro, catalogato nel documento di progetto "Attività fisica" (Cowork), usato come riferimento concettuale per alcune sezioni di questo corso (in particolare i concetti di Wu Xing/Ba Gua nel metodo Taifulness™, e il programma del corso istruttori OPES-CONI):
