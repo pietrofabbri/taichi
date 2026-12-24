@@ -20,6 +20,8 @@ Consultate il 24/12/2026 attraverso un motore di ricerca, leggendo riassunti ed 
 - [Paradoxical respiration](https://gpnotebook.com/pages/respiratory-and-chest-medicine/paradoxical-respiration), GPnotebook, e [Paradoxical breathing: Mechanism](https://medicinespecifics.com/paradoxical-breathing-abdominal-paradox-mechanism/): che cosa significa "respirazione paradossa"
 - [Effects of voluntary slow breathing on heart rate and heart rate variability](https://www.sciencedirect.com/science/article/abs/pii/S0149763422002007), Laborde e altri, 2022: revisione sistematica sul respiro lento
 - [Zong Qi (Gathering Qi)](https://www.meandqi.com/knowledge-base/concepts/zong-qi-gathering-qi), Me & Qi: dove si forma, secondo la MTC, il Qi di aria e cibo
+- [Che cosa significa "其根在脚…"](https://www.sohu.com/a/484617936_121124690), Sohu (in cinese), e [Taichi Classics](https://taijidc.wordpress.com/taichi-classics/): la frase dei piedi, delle gambe e della vita, e la sua attribuzione discussa
+- [Double weighting](https://qi-encyclopedia.com/article.php?id=57), Qi Encyclopedia: letture diverse del "doppio peso"
 
 ## Materiale personale di origine (non incluso in questo repository per diritti d'autore)
 

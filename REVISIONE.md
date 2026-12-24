@@ -15,7 +15,7 @@ Revisione dei capitoli in ordine, per coerenza, fonti e chiarezza. Aggiornato il
 | `00-fondamenta/01-principi-taoisti-e-taiji.md` | rivisto il 24/12/2026 |
 | `00-fondamenta/02-postura-e-allineamento.md` | rivisto il 24/12/2026 |
 | `00-fondamenta/03-respirazione.md` | rivisto il 24/12/2026 |
-| `00-fondamenta/04-radicamento-ed-equilibrio.md` | da rivedere |
+| `00-fondamenta/04-radicamento-ed-equilibrio.md` | rivisto il 24/12/2026 |
 | `00-fondamenta/05-camminata-tai-chi.md` | da rivedere |
 | `01-qigong/01-introduzione-qigong.md` | da rivedere |
 | `01-qigong/02-zhan-zhuang.md` | da rivedere |
@@ -74,3 +74,17 @@ Revisione dei capitoli in ordine, per coerenza, fonti e chiarezza. Aggiornato il
 - Apertura/chiusura e yin/yang sono accoppiate in modo opposto qui e nel capitolo su Yin e Yang. Quale schema segue il corso?
 - Qi di aria e cibo: petto o Dan Tian? Se si corregge, va fatto in due capitoli.
 - Il passo sulla camminata che favorisce il respiro viene dal materiale del corso: non verificabile da qui.
+
+### `00-fondamenta/04-radicamento-ed-equilibrio.md`
+
+**Cambiato**
+
+- Due rimandi corretti: le otto energie e la camminata.
+- "Mai 50/50" diventa "quasi mai 50/50, salvo nelle posizioni ferme": così com'era contraddiceva l'inizio della forma e la stazione del cavaliere.
+- Il nome del movimento 16-17 segue la tabella della Forma 24.
+- Chiarito che "Xu-Shi" significa "vuoto-pieno", in quest'ordine.
+
+**Dubbi**
+
+- La citazione finisce con "mani", l'originale con "dita". È ripetuta anche nella sezione 1 della Forma 24: si corregge in tutti e due i posti?
+- Il movimento 16-17 ha tre nomi diversi nel corso. Qui è stato usato quello della tabella; gli altri capitoli restano da allineare.
