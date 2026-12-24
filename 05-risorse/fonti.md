@@ -46,6 +46,8 @@ Aperte il 24/12/2026 con uno strumento che legge la pagina e ne riassume il cont
 - [Zangfu](https://en.wikipedia.org/wiki/Zangfu) e [Meridian](https://en.wikipedia.org/wiki/Meridian_(Chinese_medicine)), Wikipedia: caratteri, organi, dodici meridiani, Pericardio, prove scientifiche
 - [Traditional Chinese medicine](https://en.wikipedia.org/wiki/Traditional_Chinese_medicine) e [Tai chi](https://en.wikipedia.org/wiki/Tai_chi), Wikipedia: funzioni del Qi, diagnosi, posto del Tai Chi, storia, stili
 - [Five elements and eight principles](https://discuss.yangfamilytaichi.com/viewtopic.php?p=16109), forum Yang Family Tai Chi: abbinamenti diversi tra energie e trigrammi
+- [Zhang Sanfeng](https://en.wikipedia.org/wiki/Zhang_Sanfeng), Wikipedia, [Zhang Sanfeng, a legendary culture hero](https://www.chinadaily.com.cn/m/wudang/2011-07/15/content_12909757.htm), China Daily, e [Snake vs Crane](https://cookdingskitchen.blogspot.com/2012/09/snake-vs-crane.html), Cook Ding's Kitchen: epoca e versioni della leggenda
+- [Yang Luchan](https://en.wikipedia.org/wiki/Yang_Luchan) e [Yang Chengfu](https://en.wikipedia.org/wiki/Yang_Chengfu), Wikipedia, e [Taijiquan lineage](https://www.ymaa.com/articles/ymaa-taijiquan-lineage), YMAA: date, maestri, racconti sull'apprendistato
 
 ## Materiale personale di origine (non incluso in questo repository per diritti d'autore)
 

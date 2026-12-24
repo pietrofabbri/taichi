@@ -25,7 +25,7 @@ Revisione dei capitoli in ordine, per coerenza, fonti e chiarezza. Aggiornato il
 | `02-medicina-tradizionale-cinese/03-wu-xing-cinque-elementi.md` | rivisto il 24/12/2026 |
 | `02-medicina-tradizionale-cinese/04-meridiani-e-organi-zang-fu.md` | rivisto il 24/12/2026 |
 | `02-medicina-tradizionale-cinese/05-tai-chi-e-mtc-le-otto-energie.md` | rivisto il 24/12/2026 |
-| `03-storia-e-stili/01-origini-e-leggenda.md` | da rivedere |
+| `03-storia-e-stili/01-origini-e-leggenda.md` | rivisto il 24/12/2026 |
 | `03-storia-e-stili/02-principali-stili.md` | da rivedere |
 | `04-forma-24/00-overview-e-sequenza-completa.md` | da rivedere |
 | `04-forma-24/01-sezione-1-movimenti-1-6.md` | da rivedere |
@@ -207,3 +207,17 @@ Revisione dei capitoli in ordine, per coerenza, fonti e chiarezza. Aggiornato il
 
 - Il corso di Pietro usa uno schema preciso per trigrammi ed energie? Le fonti sono divise.
 - "Non serve nominarle, serve sentirle": di chi è la frase? Se è del corso, conviene dirlo accanto.
+
+### `03-storia-e-stili/01-origini-e-leggenda.md`
+
+**Cambiato**
+
+- "Fondata sui principi della MTC" diventa "condivide idee con la MTC": le fonti non dicono che nasca da lì.
+- Aggiunta una frase su Chen Wangting. Prima il capitolo dava solo la leggenda, mentre quello sugli stili lo indica come fondatore dello stile più antico.
+- "Nacque così lo stile Yang" con Yang Chengfu contraddiceva il capitolo sugli stili, che lo fa iniziare da Yang Luchan. Ora i due capitoli dicono la stessa cosa.
+- Aggiunti il pinyin accanto ai nomi vecchi e le date dei due Yang.
+
+**Dubbi**
+
+- Gazza o gru? Se la gazza viene dal materiale del corso, resta.
+- Nomi: qui restano le due grafie, vecchia e pinyin. Se scegli il pinyin, si cambia in tutto il corso in una volta.
