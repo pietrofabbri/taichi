@@ -11,7 +11,7 @@ Arrivare a eseguire con consapevolezza tecnica ed energetica la Forma 24 stile Y
 
 ## A chi è rivolto / contesto
 
-Materiale ad uso di uno studio personale quotidiano di ~10 minuti al giorno, **separato** dall'allenamento fisico generale (vedi nota in fondo). Chi lo usa ha già：
+Materiale ad uso di uno studio personale quotidiano di ~10 minuti al giorno, **separato** dall'allenamento fisico generale (vedi nota in fondo). Chi lo usa ha già:
 - background in discipline corpo-mente correlate (yoga RYT500, tai chi OPES)
 - accesso a materiale video/audio di corsi professionali (Taifulness™, "Energia e Forma", corso istruttori OPES-CONI) utilizzabile come integrazione pratica a questi testi
 
@@ -45,7 +45,7 @@ Ogni file di `04-forma-24/` è pensato per una o più sessioni da 10 minuti: let
 - [x] Struttura del repository e indice completo
 - [x] Fondamenta, Qi Gong, MTC, storia e stili: prima stesura completa
 - [x] Forma 24: sequenza completa con nomi e descrizione tecnica di base
-- [ ] Revisione dei capitoli (coerenza, fonti, chiarezza): 8 su 20, vedi [`REVISIONE.md`](./REVISIONE.md)
+- [x] Revisione dei capitoli (coerenza, fonti, chiarezza): 20 su 20, vedi [`REVISIONE.md`](./REVISIONE.md)
 - [ ] Forma 24: dettaglio applicazioni marziali movimento per movimento (da espandere)
 - [ ] Integrazione con trascrizioni dai video personali (Taifulness™, Energia e Forma)
 - [ ] Note di pratica personale / log dei progressi

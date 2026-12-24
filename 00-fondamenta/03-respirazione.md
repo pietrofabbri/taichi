@@ -41,6 +41,6 @@ Nella visione della Medicina Tradizionale Cinese, il respiro è uno dei principa
 - **Parasimpatico.** Una revisione sistematica del 2022 trova che il respiro volontariamente *lento* aumenta l'attività parasimpatica sul cuore. Riguarda la lentezza, non il solo fatto di respirare con l'addome.
 - **Senza fonte, per ora:** il massaggio agli organi, la diffusione del respiro toracico tra gli adulti occidentali e il legame con lo stress.
 - **Dove si forma il Qi.** Le fonti di MTC trovate dicono che aria e cibo si uniscono nel petto (Zong Qi), non nel Dan Tian. La stessa frase è in `02-medicina-tradizionale-cinese/01-qi-energia-vitale.md`.
-- **Apertura e chiusura.** Qui l'apertura va con l'inspirazione (yin) e la chiusura con l'espirazione (yang). In `02-medicina-tradizionale-cinese/02-yin-yang.md` l'apertura è yang e la chiusura è yin. Da accordare.
+- **Apertura e chiusura.** Qui l'apertura verso l'alto va con l'inspirazione (yin) e la chiusura con l'espirazione (yang). In `02-medicina-tradizionale-cinese/02-yin-yang.md` l'apertura è yang e la chiusura è yin. Da accordare.
 
 Link in `05-risorse/fonti.md`.

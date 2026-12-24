@@ -32,6 +32,27 @@ Consultate il 24/12/2026 attraverso un motore di ricerca, leggendo riassunti ed 
 - [Eight Brocades](https://globalspiritualstudies.com/eight-brocades/), Global Spiritual Studies: i versi tradizionali degli otto esercizi
 - [Baduanjin e equilibrio negli anziani](https://pubmed.ncbi.nlm.nih.gov/40177095/), 2025, e [Baduanjin for Health Benefits](https://onlinelibrary.wiley.com/doi/10.1155/2017/4548706), 2017: revisioni sistematiche
 
+### Capitoli dal 9 al 20
+
+Aperte il 24/12/2026 con uno strumento che legge la pagina e ne riassume il contenuto. Le citazioni letterali vanno ricontrollate sulla pagina.
+
+- [Qi](https://www.meandqi.com/knowledge-base/concepts/qi), Me & Qi, e [Functions of Qi](https://qi-encyclopedia.com/article.php?id=76), Qi Encyclopedia: funzioni e tipi di Qi
+- [Qi](https://en.wikipedia.org/wiki/Qi), Wikipedia: Qi innato e acquisito, posizione della scienza
+- [Determining the safety and effectiveness of Tai Chi](https://pmc.ncbi.nlm.nih.gov/articles/PMC9719113), 2022: rassegna di 210 revisioni sistematiche
+- [Yin and yang](https://en.wikipedia.org/wiki/Yin_and_yang), Wikipedia, e [Laozi](https://plato.stanford.edu/archives/win2017/entries/laozi/), Stanford Encyclopedia of Philosophy: origine dei termini, capitolo 42, data del Tao Te Ching
+- [Dispensa di Tai Chi](https://www.cuhk.edu.hk/peu/Intranet/subjectmaterials/handouts/2025/NTC_e.pdf), Chinese University of Hong Kong: respiro e movimento, requisiti di postura, durata della Forma 24
+- [Wuxing](https://en.wikipedia.org/wiki/Wuxing_(Chinese_philosophy)), Wikipedia: i due cicli, organi, stagioni, cinque passi
+- [Bafa Wubu](https://risingmoontaichi.squarespace.com/bafa-wubu), Rising Moon Tai Chi: otto energie e cinque passi, con esempi nella forma
+- [Zangfu](https://en.wikipedia.org/wiki/Zangfu) e [Meridian](https://en.wikipedia.org/wiki/Meridian_(Chinese_medicine)), Wikipedia: caratteri, organi, dodici meridiani, Pericardio, prove scientifiche
+- [Traditional Chinese medicine](https://en.wikipedia.org/wiki/Traditional_Chinese_medicine) e [Tai chi](https://en.wikipedia.org/wiki/Tai_chi), Wikipedia: funzioni del Qi, diagnosi, posto del Tai Chi, storia, stili
+- [Five elements and eight principles](https://discuss.yangfamilytaichi.com/viewtopic.php?p=16109), forum Yang Family Tai Chi: abbinamenti diversi tra energie e trigrammi
+- [Zhang Sanfeng](https://en.wikipedia.org/wiki/Zhang_Sanfeng), Wikipedia, [Zhang Sanfeng, a legendary culture hero](https://www.chinadaily.com.cn/m/wudang/2011-07/15/content_12909757.htm), China Daily, e [Snake vs Crane](https://cookdingskitchen.blogspot.com/2012/09/snake-vs-crane.html), Cook Ding's Kitchen: epoca e versioni della leggenda
+- [Yang Luchan](https://en.wikipedia.org/wiki/Yang_Luchan) e [Yang Chengfu](https://en.wikipedia.org/wiki/Yang_Chengfu), Wikipedia, e [Taijiquan lineage](https://www.ymaa.com/articles/ymaa-taijiquan-lineage), YMAA: date, maestri, racconti sull'apprendistato
+- [Yang-style](https://en.wikipedia.org/wiki/Yang-style_tai_chi), [Wu-style](https://en.wikipedia.org/wiki/Wu-style_tai_chi), [Wu (Hao)-style](https://en.wikipedia.org/wiki/Wu_(Hao)-style_tai_chi), [Sun-style](https://en.wikipedia.org/wiki/Sun-style_tai_chi) e [Sun Lutang](https://en.wikipedia.org/wiki/Sun_Lutang), Wikipedia: fondatori, date, caratteristiche
+- [The 24-Posture Simplified Taijiquan](https://qi-journal.com/index.php/taijiquan/taijiquan-t-ai-chi/3256-the-24-posture-simplified-taijiquan), Qi Journal, e [capitolo sul Taijiquan](https://www.tup.tsinghua.edu.cn/upload/books/yz/105723-01.pdf) (in cinese), Tsinghua University Press: origine e autori della Forma 24
+- [Dispensa sulla Forma 24](https://nwafu.edu.cn/docs/2013-05/20130523153157881809.doc) (in cinese), Northwest A&F University: sequenza dei gesti, posture e ripetizioni
+- [24 form](https://users.math.msu.edu/users/systeven/Taichi/24form.html), Michigan State University, [24-form Tai Chi](https://sites.google.com/site/taichiqigongimprovehealth/tai-chi/24-form-tai-chi) e [elenco della forma 24](https://post.smzdm.com/p/aggxp7rw/) (in cinese): ripetizioni, lati, direzioni
+
 ## Materiale personale di origine (non incluso in questo repository per diritti d'autore)
 
 Materiale video/audio/PDF di proprietà/acquistato da Pietro, catalogato nel documento di progetto "Attività fisica" (Cowork), usato come riferimento concettuale per alcune sezioni di questo corso (in particolare i concetti di Wu Xing/Ba Gua nel metodo Taifulness™, e il programma del corso istruttori OPES-CONI):
@@ -45,7 +66,7 @@ Questi materiali non sono riprodotti qui per intero (sono protetti da copyright)
 
 ## Nota metodologica
 
-Questo repository è un lavoro di sintesi didattica, non un testo accademico né un manuale ufficiale di alcuna federazione o scuola. In caso di dubbi tecnici specifici (in particolare sull'esecuzione fisica dei movimenti), fare sempre riferimento a un'istruttore qualificato dal vivo e/o al materiale video di riferimento — nessun testo scritto può sostituire l'osservazione diretta del movimento in un'arte marziale/energetica basata sul corpo.
+Questo repository è un lavoro di sintesi didattica, non un testo accademico né un manuale ufficiale di alcuna federazione o scuola. In caso di dubbi tecnici specifici (in particolare sull'esecuzione fisica dei movimenti), fare sempre riferimento a un istruttore qualificato dal vivo e/o al materiale video di riferimento — nessun testo scritto può sostituire l'osservazione diretta del movimento in un'arte marziale/energetica basata sul corpo.
 
 ## Come contribuire con nuove fonti
 
