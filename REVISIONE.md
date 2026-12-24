@@ -22,7 +22,7 @@ Revisione dei capitoli in ordine, per coerenza, fonti e chiarezza. Aggiornato il
 | `01-qigong/03-baduanjin-otto-pezzi-di-broccato.md` | rivisto il 24/12/2026 |
 | `02-medicina-tradizionale-cinese/01-qi-energia-vitale.md` | rivisto il 24/12/2026 |
 | `02-medicina-tradizionale-cinese/02-yin-yang.md` | rivisto il 24/12/2026 |
-| `02-medicina-tradizionale-cinese/03-wu-xing-cinque-elementi.md` | da rivedere |
+| `02-medicina-tradizionale-cinese/03-wu-xing-cinque-elementi.md` | rivisto il 24/12/2026 |
 | `02-medicina-tradizionale-cinese/04-meridiani-e-organi-zang-fu.md` | da rivedere |
 | `02-medicina-tradizionale-cinese/05-tai-chi-e-mtc-le-otto-energie.md` | da rivedere |
 | `03-storia-e-stili/01-origini-e-leggenda.md` | da rivedere |
@@ -167,3 +167,15 @@ Revisione dei capitoli in ordine, per coerenza, fonti e chiarezza. Aggiornato il
 
 - Apertura yang o yin? È lo stesso dubbio del capitolo sulla respirazione: serve una sola regola.
 - Cai è "ricettiva"? Così dice il materiale del corso?
+
+### `02-medicina-tradizionale-cinese/03-wu-xing-cinque-elementi.md`
+
+**Cambiato**
+
+- Aggiunta la seconda coppia del Fuoco: senza, la tabella contraddiceva il capitolo sui meridiani, che conta sei organi Fu e dice che ognuno ha una fase.
+- Aggiunti pinyin e caratteri dei cinque passi e dei due cicli.
+- "Ruotare lateralmente" in Mani come nuvole diventa "spostarsi di lato": la direzione è quella del passo.
+
+**Dubbi**
+
+- Il corso di Pietro assegna una fase a ogni passo? Se sì, va scritta qui come "schema del corso", perché le fonti sono divise.
