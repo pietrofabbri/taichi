@@ -31,7 +31,7 @@ Revisione dei capitoli in ordine, per coerenza, fonti e chiarezza. Aggiornato il
 | `04-forma-24/01-sezione-1-movimenti-1-6.md` | rivisto il 24/12/2026 |
 | `04-forma-24/02-sezione-2-movimenti-7-12.md` | rivisto il 24/12/2026 |
 | `04-forma-24/03-sezione-3-movimenti-13-18.md` | rivisto il 24/12/2026 |
-| `04-forma-24/04-sezione-4-movimenti-19-24.md` | da rivedere |
+| `04-forma-24/04-sezione-4-movimenti-19-24.md` | rivisto il 24/12/2026 |
 
 ## Dettaglio
 
@@ -286,3 +286,16 @@ Revisione dei capitoli in ordine, per coerenza, fonti e chiarezza. Aggiornato il
 
 - Gallo d'oro: la mano sale sopra la testa o all'altezza del viso? Da guardare sul video.
 - La nota di prudenza è aggiunta e non viene da uno studio. Va bene?
+
+### `04-forma-24/04-sezione-4-movimenti-19-24.md`
+
+**Cambiato**
+
+- Movimento 21: corretto l'ordine dei gesti. La stessa mano devia, si ritira e colpisce; l'altra blocca aperta.
+- Movimento 22: le braccia non si incrociano, si ritirano.
+- Movimento 20: "rapida" contraddiceva il ritmo uniforme della forma.
+- Movimento 24: detto che molte versioni finiscono a piedi uniti. Aggiunti i caratteri nei titoli.
+
+**Dubbi**
+
+- Piedi nel movimento 23: larghezza del bacino o delle spalle? E la chiusura a piedi uniti? Da guardare sul video, insieme all'inizio della forma.
