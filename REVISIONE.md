@@ -14,7 +14,7 @@ Revisione dei capitoli in ordine, per coerenza, fonti e chiarezza. Aggiornato il
 |---|---|
 | `00-fondamenta/01-principi-taoisti-e-taiji.md` | rivisto il 24/12/2026 |
 | `00-fondamenta/02-postura-e-allineamento.md` | rivisto il 24/12/2026 |
-| `00-fondamenta/03-respirazione.md` | da rivedere |
+| `00-fondamenta/03-respirazione.md` | rivisto il 24/12/2026 |
 | `00-fondamenta/04-radicamento-ed-equilibrio.md` | da rivedere |
 | `00-fondamenta/05-camminata-tai-chi.md` | da rivedere |
 | `01-qigong/01-introduzione-qigong.md` | da rivedere |
@@ -61,3 +61,16 @@ Revisione dei capitoli in ordine, per coerenza, fonti e chiarezza. Aggiornato il
 - Bacino neutro o leggermente retroverso? Anche lo Zhan Zhuang dice "leggermente retroverso". Da chiedere all'istruttore.
 - "Diao Dang" è il termine giusto per il punto 6?
 - Ginocchio: qui "non supera la punta", nel capitolo sulla camminata "sopra la caviglia". Quale indicazione tenere?
+
+### `00-fondamenta/03-respirazione.md`
+
+**Cambiato**
+
+- Tolto "paradossa" come sinonimo di respiro toracico alto: le fonti mediche danno alla parola un altro significato.
+- Segnate le affermazioni sul corpo senza fonte. Trovata una fonte per il parasimpatico, con il suo limite.
+
+**Dubbi**
+
+- Apertura/chiusura e yin/yang sono accoppiate in modo opposto qui e nel capitolo su Yin e Yang. Quale schema segue il corso?
+- Qi di aria e cibo: petto o Dan Tian? Se si corregge, va fatto in due capitoli.
+- Il passo sulla camminata che favorisce il respiro viene dal materiale del corso: non verificabile da qui.
