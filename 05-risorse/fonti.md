@@ -43,6 +43,7 @@ Aperte il 24/12/2026 con uno strumento che legge la pagina e ne riassume il cont
 - [Dispensa di Tai Chi](https://www.cuhk.edu.hk/peu/Intranet/subjectmaterials/handouts/2025/NTC_e.pdf), Chinese University of Hong Kong: respiro e movimento, requisiti di postura, durata della Forma 24
 - [Wuxing](https://en.wikipedia.org/wiki/Wuxing_(Chinese_philosophy)), Wikipedia: i due cicli, organi, stagioni, cinque passi
 - [Bafa Wubu](https://risingmoontaichi.squarespace.com/bafa-wubu), Rising Moon Tai Chi: otto energie e cinque passi, con esempi nella forma
+- [Zangfu](https://en.wikipedia.org/wiki/Zangfu) e [Meridian](https://en.wikipedia.org/wiki/Meridian_(Chinese_medicine)), Wikipedia: caratteri, organi, dodici meridiani, Pericardio, prove scientifiche
 
 ## Materiale personale di origine (non incluso in questo repository per diritti d'autore)
 

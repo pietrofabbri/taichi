@@ -23,7 +23,7 @@ Revisione dei capitoli in ordine, per coerenza, fonti e chiarezza. Aggiornato il
 | `02-medicina-tradizionale-cinese/01-qi-energia-vitale.md` | rivisto il 24/12/2026 |
 | `02-medicina-tradizionale-cinese/02-yin-yang.md` | rivisto il 24/12/2026 |
 | `02-medicina-tradizionale-cinese/03-wu-xing-cinque-elementi.md` | rivisto il 24/12/2026 |
-| `02-medicina-tradizionale-cinese/04-meridiani-e-organi-zang-fu.md` | da rivedere |
+| `02-medicina-tradizionale-cinese/04-meridiani-e-organi-zang-fu.md` | rivisto il 24/12/2026 |
 | `02-medicina-tradizionale-cinese/05-tai-chi-e-mtc-le-otto-energie.md` | da rivedere |
 | `03-storia-e-stili/01-origini-e-leggenda.md` | da rivedere |
 | `03-storia-e-stili/02-principali-stili.md` | da rivedere |
@@ -179,3 +179,17 @@ Revisione dei capitoli in ordine, per coerenza, fonti e chiarezza. Aggiornato il
 **Dubbi**
 
 - Il corso di Pietro assegna una fase a ogni passo? Se sì, va scritta qui come "schema del corso", perché le fonti sono divise.
+
+### `02-medicina-tradizionale-cinese/04-meridiani-e-organi-zang-fu.md`
+
+**Cambiato**
+
+- Aggiunto il Pericardio: senza, i conti dei 12 meridiani non tornavano.
+- Corretto il rapporto tra essenza (Jing) e Yuan Qi, con una fonte.
+- Aggiunti i caratteri. Chiarito che "Shen" sono due parole diverse, mente e Rene.
+- Tolto il rimando allo "Stato di avanzamento" del README, che non parla di meridiani.
+- "Ascoltazione/olfazione" diventa "auscultazione/olfattazione".
+
+**Dubbi**
+
+- Vuoi mettere i meridiani nella Forma 24 tra le cose da fare del README? Il capitolo lo dava per scritto, ma non c'è.
