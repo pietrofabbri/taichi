@@ -20,7 +20,7 @@ L'arte passò quindi da Yang Lu Ch'an ai suoi figli e, da loro, al nipote **Yang
 
 ## Perché questo contesto conta per chi pratica
 
-Conoscere queste origini non è semplice folklore: aiuta a capire perché il Tai Chi, pur essendo un'arte marziale a tutti gli effetti, viene oggi insegnato e praticato in tutto il mondo prevalentemente per i suoi benefici sul benessere psicofisico — una transizione che affonda le radici proprio nel percorso storico dello stile Yang, il più diffuso al mondo (vedi tabella comparativa in `02-principali-stili.md`).
+Conoscere queste origini non è semplice folklore: aiuta a capire perché il Tai Chi, pur essendo un'arte marziale a tutti gli effetti, viene oggi insegnato e praticato in tutto il mondo prevalentemente per i suoi benefici sul benessere psicofisico — una transizione che affonda le radici proprio nel percorso storico dello stile Yang, il più diffuso al mondo (vedi `02-principali-stili.md`).
 
 ## Fonti e punti da verificare
 

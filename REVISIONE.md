@@ -26,7 +26,7 @@ Revisione dei capitoli in ordine, per coerenza, fonti e chiarezza. Aggiornato il
 | `02-medicina-tradizionale-cinese/04-meridiani-e-organi-zang-fu.md` | rivisto il 24/12/2026 |
 | `02-medicina-tradizionale-cinese/05-tai-chi-e-mtc-le-otto-energie.md` | rivisto il 24/12/2026 |
 | `03-storia-e-stili/01-origini-e-leggenda.md` | rivisto il 24/12/2026 |
-| `03-storia-e-stili/02-principali-stili.md` | da rivedere |
+| `03-storia-e-stili/02-principali-stili.md` | rivisto il 24/12/2026 |
 | `04-forma-24/00-overview-e-sequenza-completa.md` | da rivedere |
 | `04-forma-24/01-sezione-1-movimenti-1-6.md` | da rivedere |
 | `04-forma-24/02-sezione-2-movimenti-7-12.md` | da rivedere |
@@ -221,3 +221,16 @@ Revisione dei capitoli in ordine, per coerenza, fonti e chiarezza. Aggiornato il
 
 - Gazza o gru? Se la gazza viene dal materiale del corso, resta.
 - Nomi: qui restano le due grafie, vecchia e pinyin. Se scegli il pinyin, si cambia in tutto il corso in una volta.
+
+### `03-storia-e-stili/02-principali-stili.md`
+
+**Cambiato**
+
+- Errore di nome: "Wu Quanyu" è Wu Quanyou.
+- Aggiunte le date di Sun Lutang e i tre stili che ha unito.
+- Aggiunti i caratteri degli stili: i due "Wu" in cinese sono cognomi diversi, e così si vede.
+- Spiegato da dove viene "Hao".
+
+**Dubbi**
+
+- Stile Sun e "dinamismo": viene dal materiale del corso?
