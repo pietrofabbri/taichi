@@ -18,7 +18,7 @@ Revisione dei capitoli in ordine, per coerenza, fonti e chiarezza. Aggiornato il
 | `00-fondamenta/04-radicamento-ed-equilibrio.md` | rivisto il 24/12/2026 |
 | `00-fondamenta/05-camminata-tai-chi.md` | rivisto il 24/12/2026 |
 | `01-qigong/01-introduzione-qigong.md` | rivisto il 24/12/2026 |
-| `01-qigong/02-zhan-zhuang.md` | da rivedere |
+| `01-qigong/02-zhan-zhuang.md` | rivisto il 24/12/2026 |
 | `01-qigong/03-baduanjin-otto-pezzi-di-broccato.md` | da rivedere |
 | `02-medicina-tradizionale-cinese/01-qi-energia-vitale.md` | da rivedere |
 | `02-medicina-tradizionale-cinese/02-yin-yang.md` | da rivedere |
@@ -113,3 +113,16 @@ Revisione dei capitoli in ordine, per coerenza, fonti e chiarezza. Aggiornato il
 
 - "Nei Gong" come sinonimo di Qi Gong marziale: lo dice il corso o è una semplificazione?
 - Per le quattro categorie serve una fonte.
+
+### `01-qigong/02-zhan-zhuang.md`
+
+**Cambiato**
+
+- I "Benefici attesi" sono presentati come tradizione ed esperienza, non come fatti provati.
+- Segnati "tutte le arti marziali interne" e la spiegazione dei tremori.
+
+**Dubbi**
+
+- Bacino: stessa domanda del capitolo sulla postura.
+- L'avvertenza su dolore e capogiri è una cautela aggiunta nella nota, non viene da uno studio. Va bene?
+- La frase sui 20-40 minuti dei praticanti esperti è senza fonte.

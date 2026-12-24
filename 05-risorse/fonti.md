@@ -27,6 +27,7 @@ Consultate il 24/12/2026 attraverso un motore di ricerca, leggendo riassunti ed 
 - [Exercise for preventing falls](https://www.cochrane.org/about-us/news/new-cochrane-review-assesses-benefits-and-harms-exercise-preventing-falls-older-people-living), Cochrane, 2019: esercizio, Tai Chi e cadute negli anziani
 - [Yiquan](https://en.wikipedia.org/wiki/Yiquan), Wikipedia, e [Stepping Methods in Yiquan](https://dyhr.com/2026/04/04/the-art-of-moving-without-moving-stepping-methods-in-yiquan-and-the-internal-martial-arts/), dyhr.com: passi e posture dello Yiquan
 - [Qigong Therapy in 1950s China](https://www.eastasianhistory.org/40/Otehode-and-Penny/index.html), East Asian History, e [Qigong Fever](https://journals.openedition.org/chinaperspectives/4949), recensione del libro di D. Palmer: storia del nome "Qi Gong"
+- [The effects of standing meditation on balance](https://scholarworks.calstate.edu/downloads/hx11xg17b), tesi, California State University: muscoli profondi nella meditazione in piedi
 
 ## Materiale personale di origine (non incluso in questo repository per diritti d'autore)
 
