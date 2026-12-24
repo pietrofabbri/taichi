@@ -21,7 +21,7 @@ Revisione dei capitoli in ordine, per coerenza, fonti e chiarezza. Aggiornato il
 | `01-qigong/02-zhan-zhuang.md` | rivisto il 24/12/2026 |
 | `01-qigong/03-baduanjin-otto-pezzi-di-broccato.md` | rivisto il 24/12/2026 |
 | `02-medicina-tradizionale-cinese/01-qi-energia-vitale.md` | rivisto il 24/12/2026 |
-| `02-medicina-tradizionale-cinese/02-yin-yang.md` | da rivedere |
+| `02-medicina-tradizionale-cinese/02-yin-yang.md` | rivisto il 24/12/2026 |
 | `02-medicina-tradizionale-cinese/03-wu-xing-cinque-elementi.md` | da rivedere |
 | `02-medicina-tradizionale-cinese/04-meridiani-e-organi-zang-fu.md` | da rivedere |
 | `02-medicina-tradizionale-cinese/05-tai-chi-e-mtc-le-otto-energie.md` | da rivedere |
@@ -154,3 +154,16 @@ Revisione dei capitoli in ordine, per coerenza, fonti e chiarezza. Aggiornato il
 
 - Qi di aria e cibo: petto o Dan Tian? La risposta vale per questo capitolo e per quello sulla respirazione.
 - "Non rinnovabile": è una frase del materiale del corso?
+
+### `02-medicina-tradizionale-cinese/02-yin-yang.md`
+
+**Cambiato**
+
+- Corretta l'origine: Yin e Yang non nascono con il Tao Te Ching. Corretta anche la data tradizionale del libro.
+- Aggiunti i caratteri e il significato di Taijitu.
+- Il nome del movimento 16-17 segue la tabella della Forma 24.
+
+**Dubbi**
+
+- Apertura yang o yin? È lo stesso dubbio del capitolo sulla respirazione: serve una sola regola.
+- Cai è "ricettiva"? Così dice il materiale del corso?

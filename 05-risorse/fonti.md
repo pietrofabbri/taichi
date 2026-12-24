@@ -39,6 +39,8 @@ Aperte il 24/12/2026 con uno strumento che legge la pagina e ne riassume il cont
 - [Qi](https://www.meandqi.com/knowledge-base/concepts/qi), Me & Qi, e [Functions of Qi](https://qi-encyclopedia.com/article.php?id=76), Qi Encyclopedia: funzioni e tipi di Qi
 - [Qi](https://en.wikipedia.org/wiki/Qi), Wikipedia: Qi innato e acquisito, posizione della scienza
 - [Determining the safety and effectiveness of Tai Chi](https://pmc.ncbi.nlm.nih.gov/articles/PMC9719113), 2022: rassegna di 210 revisioni sistematiche
+- [Yin and yang](https://en.wikipedia.org/wiki/Yin_and_yang), Wikipedia, e [Laozi](https://plato.stanford.edu/archives/win2017/entries/laozi/), Stanford Encyclopedia of Philosophy: origine dei termini, capitolo 42, data del Tao Te Ching
+- [Dispensa di Tai Chi](https://www.cuhk.edu.hk/peu/Intranet/subjectmaterials/handouts/2025/NTC_e.pdf), Chinese University of Hong Kong: respiro e movimento, requisiti di postura, durata della Forma 24
 
 ## Materiale personale di origine (non incluso in questo repository per diritti d'autore)
 
