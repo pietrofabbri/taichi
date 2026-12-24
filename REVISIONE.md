@@ -17,7 +17,7 @@ Revisione dei capitoli in ordine, per coerenza, fonti e chiarezza. Aggiornato il
 | `00-fondamenta/03-respirazione.md` | rivisto il 24/12/2026 |
 | `00-fondamenta/04-radicamento-ed-equilibrio.md` | rivisto il 24/12/2026 |
 | `00-fondamenta/05-camminata-tai-chi.md` | rivisto il 24/12/2026 |
-| `01-qigong/01-introduzione-qigong.md` | da rivedere |
+| `01-qigong/01-introduzione-qigong.md` | rivisto il 24/12/2026 |
 | `01-qigong/02-zhan-zhuang.md` | da rivedere |
 | `01-qigong/03-baduanjin-otto-pezzi-di-broccato.md` | da rivedere |
 | `02-medicina-tradizionale-cinese/01-qi-energia-vitale.md` | da rivedere |
@@ -101,3 +101,15 @@ Revisione dei capitoli in ordine, per coerenza, fonti e chiarezza. Aggiornato il
 - Tra i tipi di passo mancano il passo indietro (Respingere la scimmia) e il passo laterale vero e proprio (Mani come nuvole). Vuoi aggiungerli?
 - Punto 3 della sequenza: il piede si appoggia tutto prima del trasferimento del peso o alla fine? Da controllare sul video.
 - "Molte scuole dedicano settimane alla sola camminata" viene dal materiale del corso: non verificabile da qui.
+
+### `01-qigong/01-introduzione-qigong.md`
+
+**Cambiato**
+
+- "Il singolo esercizio più efficace" diventa "considerato da molti maestri il singolo esercizio più importante", come nel capitolo sullo Zhan Zhuang. Prima era un'affermazione senza fonte.
+- Precisato che sono antiche le pratiche, non il nome "Qi Gong".
+
+**Dubbi**
+
+- "Nei Gong" come sinonimo di Qi Gong marziale: lo dice il corso o è una semplificazione?
+- Per le quattro categorie serve una fonte.

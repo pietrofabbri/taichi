@@ -26,6 +26,7 @@ Consultate il 24/12/2026 attraverso un motore di ricerca, leggendo riassunti ed 
 - [Age-related differences in Tai Chi gait](https://pubmed.ncbi.nlm.nih.gov/18226662/) e [Ground contact characteristics of Tai Chi gait](https://www.sciencedirect.com/science/article/abs/pii/S0966636204001134): studi sulla camminata Tai Chi
 - [Exercise for preventing falls](https://www.cochrane.org/about-us/news/new-cochrane-review-assesses-benefits-and-harms-exercise-preventing-falls-older-people-living), Cochrane, 2019: esercizio, Tai Chi e cadute negli anziani
 - [Yiquan](https://en.wikipedia.org/wiki/Yiquan), Wikipedia, e [Stepping Methods in Yiquan](https://dyhr.com/2026/04/04/the-art-of-moving-without-moving-stepping-methods-in-yiquan-and-the-internal-martial-arts/), dyhr.com: passi e posture dello Yiquan
+- [Qigong Therapy in 1950s China](https://www.eastasianhistory.org/40/Otehode-and-Penny/index.html), East Asian History, e [Qigong Fever](https://journals.openedition.org/chinaperspectives/4949), recensione del libro di D. Palmer: storia del nome "Qi Gong"
 
 ## Materiale personale di origine (non incluso in questo repository per diritti d'autore)
 
