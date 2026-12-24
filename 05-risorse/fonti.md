@@ -49,6 +49,9 @@ Aperte il 24/12/2026 con uno strumento che legge la pagina e ne riassume il cont
 - [Zhang Sanfeng](https://en.wikipedia.org/wiki/Zhang_Sanfeng), Wikipedia, [Zhang Sanfeng, a legendary culture hero](https://www.chinadaily.com.cn/m/wudang/2011-07/15/content_12909757.htm), China Daily, e [Snake vs Crane](https://cookdingskitchen.blogspot.com/2012/09/snake-vs-crane.html), Cook Ding's Kitchen: epoca e versioni della leggenda
 - [Yang Luchan](https://en.wikipedia.org/wiki/Yang_Luchan) e [Yang Chengfu](https://en.wikipedia.org/wiki/Yang_Chengfu), Wikipedia, e [Taijiquan lineage](https://www.ymaa.com/articles/ymaa-taijiquan-lineage), YMAA: date, maestri, racconti sull'apprendistato
 - [Yang-style](https://en.wikipedia.org/wiki/Yang-style_tai_chi), [Wu-style](https://en.wikipedia.org/wiki/Wu-style_tai_chi), [Wu (Hao)-style](https://en.wikipedia.org/wiki/Wu_(Hao)-style_tai_chi), [Sun-style](https://en.wikipedia.org/wiki/Sun-style_tai_chi) e [Sun Lutang](https://en.wikipedia.org/wiki/Sun_Lutang), Wikipedia: fondatori, date, caratteristiche
+- [The 24-Posture Simplified Taijiquan](https://qi-journal.com/index.php/taijiquan/taijiquan-t-ai-chi/3256-the-24-posture-simplified-taijiquan), Qi Journal, e [capitolo sul Taijiquan](https://www.tup.tsinghua.edu.cn/upload/books/yz/105723-01.pdf) (in cinese), Tsinghua University Press: origine e autori della Forma 24
+- [Dispensa sulla Forma 24](https://nwafu.edu.cn/docs/2013-05/20130523153157881809.doc) (in cinese), Northwest A&F University: sequenza dei gesti, posture e ripetizioni
+- [24 form](https://users.math.msu.edu/users/systeven/Taichi/24form.html), Michigan State University, [24-form Tai Chi](https://sites.google.com/site/taichiqigongimprovehealth/tai-chi/24-form-tai-chi) e [elenco della forma 24](https://post.smzdm.com/p/aggxp7rw/) (in cinese): ripetizioni, lati, direzioni
 
 ## Materiale personale di origine (non incluso in questo repository per diritti d'autore)
 

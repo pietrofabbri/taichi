@@ -27,7 +27,7 @@ Revisione dei capitoli in ordine, per coerenza, fonti e chiarezza. Aggiornato il
 | `02-medicina-tradizionale-cinese/05-tai-chi-e-mtc-le-otto-energie.md` | rivisto il 24/12/2026 |
 | `03-storia-e-stili/01-origini-e-leggenda.md` | rivisto il 24/12/2026 |
 | `03-storia-e-stili/02-principali-stili.md` | rivisto il 24/12/2026 |
-| `04-forma-24/00-overview-e-sequenza-completa.md` | da rivedere |
+| `04-forma-24/00-overview-e-sequenza-completa.md` | rivisto il 24/12/2026 |
 | `04-forma-24/01-sezione-1-movimenti-1-6.md` | da rivedere |
 | `04-forma-24/02-sezione-2-movimenti-7-12.md` | da rivedere |
 | `04-forma-24/03-sezione-3-movimenti-13-18.md` | da rivedere |
@@ -234,3 +234,17 @@ Revisione dei capitoli in ordine, per coerenza, fonti e chiarezza. Aggiornato il
 **Dubbi**
 
 - Stile Sun e "dinamismo": viene dal materiale del corso?
+
+### `04-forma-24/00-overview-e-sequenza-completa.md`
+
+**Cambiato**
+
+- "Simmetrica: ogni tecnica principale a sinistra e a destra" non è vero per tutte: ora è scritto quali sì e quali no.
+- "La più praticata al mondo" diventa "una delle più praticate", come dice la fonte.
+- Aggiunta la colonna con i caratteri: il README la prometteva, ma mancava.
+- Corretto il pinyin di Pípá. Uniformato il nome del movimento 20.
+
+**Dubbi**
+
+- 1955 o 1956? Il corso tiene il 1956, come la maggior parte delle fonti.
+- Caratteri semplificati qui e tradizionali altrove: va bene, o ne vuoi uno solo?
