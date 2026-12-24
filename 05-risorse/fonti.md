@@ -44,6 +44,8 @@ Aperte il 24/12/2026 con uno strumento che legge la pagina e ne riassume il cont
 - [Wuxing](https://en.wikipedia.org/wiki/Wuxing_(Chinese_philosophy)), Wikipedia: i due cicli, organi, stagioni, cinque passi
 - [Bafa Wubu](https://risingmoontaichi.squarespace.com/bafa-wubu), Rising Moon Tai Chi: otto energie e cinque passi, con esempi nella forma
 - [Zangfu](https://en.wikipedia.org/wiki/Zangfu) e [Meridian](https://en.wikipedia.org/wiki/Meridian_(Chinese_medicine)), Wikipedia: caratteri, organi, dodici meridiani, Pericardio, prove scientifiche
+- [Traditional Chinese medicine](https://en.wikipedia.org/wiki/Traditional_Chinese_medicine) e [Tai chi](https://en.wikipedia.org/wiki/Tai_chi), Wikipedia: funzioni del Qi, diagnosi, posto del Tai Chi, storia, stili
+- [Five elements and eight principles](https://discuss.yangfamilytaichi.com/viewtopic.php?p=16109), forum Yang Family Tai Chi: abbinamenti diversi tra energie e trigrammi
 
 ## Materiale personale di origine (non incluso in questo repository per diritti d'autore)
 

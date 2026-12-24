@@ -24,7 +24,7 @@ Revisione dei capitoli in ordine, per coerenza, fonti e chiarezza. Aggiornato il
 | `02-medicina-tradizionale-cinese/02-yin-yang.md` | rivisto il 24/12/2026 |
 | `02-medicina-tradizionale-cinese/03-wu-xing-cinque-elementi.md` | rivisto il 24/12/2026 |
 | `02-medicina-tradizionale-cinese/04-meridiani-e-organi-zang-fu.md` | rivisto il 24/12/2026 |
-| `02-medicina-tradizionale-cinese/05-tai-chi-e-mtc-le-otto-energie.md` | da rivedere |
+| `02-medicina-tradizionale-cinese/05-tai-chi-e-mtc-le-otto-energie.md` | rivisto il 24/12/2026 |
 | `03-storia-e-stili/01-origini-e-leggenda.md` | da rivedere |
 | `03-storia-e-stili/02-principali-stili.md` | da rivedere |
 | `04-forma-24/00-overview-e-sequenza-completa.md` | da rivedere |
@@ -193,3 +193,17 @@ Revisione dei capitoli in ordine, per coerenza, fonti e chiarezza. Aggiornato il
 **Dubbi**
 
 - Vuoi mettere i meridiani nella Forma 24 tra le cose da fare del README? Il capitolo lo dava per scritto, ma non c'è.
+
+### `02-medicina-tradizionale-cinese/05-tai-chi-e-mtc-le-otto-energie.md`
+
+**Cambiato**
+
+- "Parte integrante della MTC" e "ottimizzare i risultati" andavano oltre le fonti: ora è scritto che è una tradizione, non un'efficacia dimostrata.
+- Aggiunti i caratteri delle otto energie.
+- Corretto "ogni energia prende il nome da una parte del corpo": vale solo per il gomito.
+- "Ogni blocco indica l'energia" diventa "le schede indicano, dove rilevante": non tutti i movimenti la riportano.
+
+**Dubbi**
+
+- Il corso di Pietro usa uno schema preciso per trigrammi ed energie? Le fonti sono divise.
+- "Non serve nominarle, serve sentirle": di chi è la frase? Se è del corso, conviene dirlo accanto.
