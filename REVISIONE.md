@@ -256,6 +256,7 @@ Revisione dei capitoli in ordine, per coerenza, fonti e chiarezza. Aggiornato il
 - Ripetizioni corrette: criniera tre volte, scimmia quattro. Prima erano "due, a volte tre" e "due".
 - Gru bianca: il palmo della mano alta non guarda in fuori, ma di lato e indietro.
 - Aggiunti i caratteri cinesi nei titoli e corretto il pinyin di Pípá.
+- I prerequisiti in testa puntavano a file senza la cartella: rimandi completati.
 
 **Dubbi**
 
@@ -280,12 +281,12 @@ Revisione dei capitoli in ordine, per coerenza, fonti e chiarezza. Aggiornato il
 
 - Movimento 15: la rotazione si fa con un passaggio di peso, non girando su una gamba sola.
 - Movimento 18: corretta la frase per cui prima non ci sono diagonali. Il primo calcio e il doppio pugno lo sono già.
+- Movimento 16-17: il titolo ora ha lo stesso nome della tabella.
 - Aggiunti i caratteri nei titoli. Segnata un'energia senza fonte.
 
 **Dubbi**
 
 - Gallo d'oro: la mano sale sopra la testa o all'altezza del viso? Da guardare sul video.
-- La nota di prudenza è aggiunta e non viene da uno studio. Va bene?
 
 ### `04-forma-24/04-sezione-4-movimenti-19-24.md`
 

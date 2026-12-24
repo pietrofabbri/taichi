@@ -36,7 +36,7 @@ Questa è la sezione tecnicamente più impegnativa della Forma 24: contiene tutt
 
 ---
 
-## 16-17. Zuǒ/Yòu Xiàshì Dúlì (左下势独立 / 右下势独立) — Passo accucciato e il Gallo d'oro si alza su una gamba (sx, poi dx)
+## 16-17. Zuǒ/Yòu Xiàshì Dúlì (左下势独立 / 右下势独立) — Passo accucciato e Gallo d'oro si alza (sx, poi dx)
 
 **Postura**: transizione da posizione molto bassa a equilibrio alto su una gamba sola — il contrasto posturale più estremo di tutta la forma.
 
@@ -61,6 +61,5 @@ Questa è la sezione tecnicamente più impegnativa della Forma 24: contiene tutt
 - **Gallo d'oro.** La dispensa conferma la sequenza: posizione bassa, passo arcuato, equilibrio su una gamba con la mano che sale. L'altezza "sopra la testa" del braccio è *da verificare* sul video.
 - **Spola.** Prima a destra, poi a sinistra, tutte e due in passo arcuato: confermato.
 - **Energia Ji nel doppio pugno.** Nessuna fonte trovata.
-- **Prudenza.** L'indicazione del testo di non forzare la posizione bassa resta valida; con problemi a ginocchia, anche o equilibrio decide un medico o un istruttore.
 
 Link in `05-risorse/fonti.md`.

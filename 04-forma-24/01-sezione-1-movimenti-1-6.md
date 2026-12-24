@@ -1,6 +1,6 @@
 # Sezione 1 — Movimenti 1-6
 
-Prerequisiti consigliati: `00-fondamenta/01-principi-taoisti-e-taiji.md`, `02-postura-e-allineamento.md`, `04-radicamento-ed-equilibrio.md`, `05-camminata-tai-chi.md`.
+Prerequisiti consigliati: `00-fondamenta/01-principi-taoisti-e-taiji.md`, `00-fondamenta/02-postura-e-allineamento.md`, `00-fondamenta/04-radicamento-ed-equilibrio.md`, `00-fondamenta/05-camminata-tai-chi.md`.
 
 ---
 

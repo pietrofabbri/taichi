@@ -11,7 +11,7 @@ Arrivare a eseguire con consapevolezza tecnica ed energetica la Forma 24 stile Y
 
 ## A chi è rivolto / contesto
 
-Materiale ad uso di uno studio personale quotidiano di ~10 minuti al giorno, **separato** dall'allenamento fisico generale (vedi nota in fondo). Chi lo usa ha già：
+Materiale ad uso di uno studio personale quotidiano di ~10 minuti al giorno, **separato** dall'allenamento fisico generale (vedi nota in fondo). Chi lo usa ha già:
 - background in discipline corpo-mente correlate (yoga RYT500, tai chi OPES)
 - accesso a materiale video/audio di corsi professionali (Taifulness™, "Energia e Forma", corso istruttori OPES-CONI) utilizzabile come integrazione pratica a questi testi
 

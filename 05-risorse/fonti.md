@@ -66,7 +66,7 @@ Questi materiali non sono riprodotti qui per intero (sono protetti da copyright)
 
 ## Nota metodologica
 
-Questo repository è un lavoro di sintesi didattica, non un testo accademico né un manuale ufficiale di alcuna federazione o scuola. In caso di dubbi tecnici specifici (in particolare sull'esecuzione fisica dei movimenti), fare sempre riferimento a un'istruttore qualificato dal vivo e/o al materiale video di riferimento — nessun testo scritto può sostituire l'osservazione diretta del movimento in un'arte marziale/energetica basata sul corpo.
+Questo repository è un lavoro di sintesi didattica, non un testo accademico né un manuale ufficiale di alcuna federazione o scuola. In caso di dubbi tecnici specifici (in particolare sull'esecuzione fisica dei movimenti), fare sempre riferimento a un istruttore qualificato dal vivo e/o al materiale video di riferimento — nessun testo scritto può sostituire l'osservazione diretta del movimento in un'arte marziale/energetica basata sul corpo.
 
 ## Come contribuire con nuove fonti
 

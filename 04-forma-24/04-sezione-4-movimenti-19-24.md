@@ -72,10 +72,10 @@ Una volta appresa la sequenza completa (anche in forma imperfetta), l'obiettivo 
 
 ## Fonti e punti da verificare
 
-- **Movimento 21.** Il nome cinese elenca tre gesti: 搬 (deviare), 拦 (bloccare), 捶 (colpire di pugno). Nella dispensa il pugno si forma prima, devia e si raccoglie; poi la palma blocca; poi il pugno colpisce.
+- **Movimento 21.** Il nome cinese elenca tre gesti: 搬 (deviare), 拦 (bloccare), 捶 (colpire di pugno). Nella dispensa il pugno si forma prima, devia e si raccoglie; poi il palmo dell'altra mano blocca; poi il pugno colpisce.
 - **Movimento 22.** La dispensa parla di mani che passano, girano i palmi, si ritirano e spingono. Non dice che le braccia si incrociano: quello è il movimento 23.
 - **Movimento 20.** "Rapida" contraddiceva il ritmo uniforme della forma. Le fonti chiedono movimenti lenti e continui, senza pause.
-- **Chiusura.** Nella dispensa si riuniscono i piedi e si torna in piedi composti, come all'inizio.
+- **Chiusura.** Nella dispensa si riuniscono i piedi e si torna in piedi, come all'inizio.
 - **Movimento 19.** Cai in *Ago in fondo al mare* è confermato da una fonte. Passo vuoto confermato; l'inclinazione del busto è *da verificare* sul video.
 - **Energia An nel pugno e larghezza dei piedi nel movimento 23** (bacino qui, spalle nel movimento 1): *da verificare*.
 

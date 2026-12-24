@@ -26,7 +26,7 @@ L'intero impianto teorico del Tai Chi presuppone che la pratica (movimento lento
 - una migliore circolazione del Qi nei meridiani (vedi `04-meridiani-e-organi-zang-fu.md`)
 - una riduzione delle "stagnazioni" di Qi, che nella MTC sono considerate causa comune di disagio fisico ed emotivo
 
-**Nota epistemologica**: il concetto di Qi e di meridiani non ha un corrispettivo anatomico dimostrato dalla medicina scientifica occidentale (la ricerca scientifica non ha trovato evidenza anatomica dei meridiani). Questo corso presenta la teoria della MTC come **cornice tradizionale e culturale** che dà senso storico e didattico alla pratica del Tai Chi, così come viene insegnata e tramandata, senza per questo sostenere affermazioni di efficacia clinica che vadano oltre quanto supportato dall'evidenza scientifica disponibile (gli effetti del Tai Chi studiati finora, come quelli su equilibrio e benessere percepito, hanno prove di qualità diversa, vedi in fondo, e sono spiegabili anche con meccanismi fisiologici convenzionali, indipendentemente dal modello energetico tradizionale).
+**Nota epistemologica**: il concetto di Qi e di meridiani non ha un corrispettivo anatomico dimostrato dalla medicina scientifica occidentale (la ricerca scientifica non ha trovato evidenza anatomica dei meridiani). Questo corso presenta la teoria della MTC come **cornice tradizionale e culturale** che dà senso storico e didattico alla pratica del Tai Chi, così come viene insegnata e tramandata, senza per questo sostenere affermazioni di efficacia clinica che vadano oltre quanto supportato dall'evidenza scientifica disponibile (gli effetti di pratiche come il Tai Chi su equilibrio, flessibilità, benessere percepito e gestione dello stress, studiati con prove di qualità diversa, vedi in fondo, sono spiegabili anche con meccanismi fisiologici convenzionali, indipendentemente dal modello energetico tradizionale).
 
 ## Intenzione (Yi) e Qi
 
@@ -35,10 +35,10 @@ Un principio spesso ripetuto nella pratica (anche nel materiale video di riferim
 ## Fonti e punti da verificare
 
 - **Le cinque funzioni.** Sono quelle elencate dalle fonti di MTC trovate: spinta, calore, difesa, contenimento, trasformazione. Una delle fonti ne aggiunge altre due, nutrimento e regolazione. È teoria tradizionale, non fisiologia.
-- **Carenza di Qi.** Pallore, stanchezza e respiro corto compaiono nelle descrizioni tradizionali. Gli stessi segni possono avere molte cause: non servono a farsi una diagnosi da soli.
+- **Carenza di Qi.** Pallore, stanchezza e respiro corto compaiono nelle descrizioni tradizionali. È il linguaggio della teoria, non una diagnosi.
 - **Yuan Qi.** Le fonti dicono che si riceve dai genitori e che sta nei Reni. Che sia "non rinnovabile" è *da verificare*: nessuna delle pagine lette lo afferma.
 - **Dove si forma il Qi di aria e cibo.** La fonte di MTC consultata mette nel petto il Qi che si raccoglie (Zong Qi, 宗氣). È lo stesso dubbio di `00-fondamenta/03-respirazione.md`.
-- **Che cosa dicono gli studi.** Una rassegna del 2022 su 210 revisioni trova benefici in più campi, tra cui il rischio di cadute e la qualità della vita. Solo il 7% delle stime ha una certezza alta; più della metà l'ha bassa o molto bassa. Flessibilità e stress sono stati tolti dalla frase perché non sono tra i risultati più solidi della rassegna.
+- **Che cosa dicono gli studi.** Una rassegna del 2022 su 210 revisioni trova benefici in più campi, tra cui il rischio di cadute e la qualità della vita. Solo il 7% delle stime ha una certezza alta; più della metà l'ha bassa o molto bassa. Flessibilità e gestione dello stress non sono tra i risultati più costanti della rassegna: *da verificare*.
 - **Yi Dao Qi Dao.** Il detto è comune tra gli insegnanti. L'origine è *da verificare*.
 
 Link in `05-risorse/fonti.md`.

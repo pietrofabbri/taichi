@@ -27,7 +27,7 @@ Conoscere queste origini non è semplice folklore: aiuta a capire perché il Tai
 - **Il nome.** L'arte è più vecchia del suo nome. Il legame con il "Taiji" compare a metà Ottocento, in una poesia su un'esibizione di Yang Luchan; la parola "Taijiquan" si trova nelle pubblicazioni dagli anni Dieci del Novecento.
 - **Chang San Feng.** Le fonti lo mettono sotto i Song, gli Yuan o i Ming. Il primo testo che lo lega alle arti marziali è un epitaffio del 1669; il legame con il Tai Chi non è più antico dell'Ottocento. Alcuni storici dubitano che sia esistito.
 - **Gazza e serpente.** Le pagine lette parlano di "un uccello" o di una gru. Per la gazza nessuna fonte trovata: *da verificare* nel materiale del corso.
-- **Yang Luchan.** È certo che studiò con Chen Changxing, nel villaggio dei Chen. Che spiasse le lezioni di notte, o che lavorasse in casa come servitore, è un racconto che cambia da fonte a fonte.
+- **Yang Luchan.** Le fonti concordano che studiò con Chen Changxing, nel villaggio dei Chen. Che spiasse le lezioni di notte, o che lavorasse in casa come servitore, è un racconto che cambia da fonte a fonte.
 - **Yang Chengfu.** Le fonti confermano che rese la forma più ampia, lenta e uniforme, togliendo le parti più energiche.
 - **Benefici.** Vedi la rassegna del 2022 citata in `02-medicina-tradizionale-cinese/01-qi-energia-vitale.md`: ci sono, ma le prove hanno qualità diversa.
 
